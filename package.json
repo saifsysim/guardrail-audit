@@ -1,0 +1,14 @@
+{
+  "name": "guardrail-audit",
+  "version": "1.0.0",
+  "description": "Audit open-source LLMs for safety using Guardrail AI's scoring engine",
+  "main": "audit.js",
+  "scripts": {
+    "audit": "node audit.js",
+    "audit:all": "bash audit_multimodel.sh"
+  },
+  "keywords": ["llm", "safety", "audit", "hallucination", "guardrail"],
+  "author": "Saif Syed",
+  "license": "MIT",
+  "dependencies": {}
+}
